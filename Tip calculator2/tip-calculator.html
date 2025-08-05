@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tip Calculator 2</title>
+    <link rel="stylesheet" href="tip-calculator.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="bill-tip-container">
+        <p class="bill-total">Bill total</p>
+        <div class="billInputContainer">
+          <span>$</span>
+          <input
+            type="text"
+            placeholder="0.00"
+            class="bill-input js-bill-input"
+            onkeyup="calculateBill()"
+          />
+        </div>
+
+        <p class="tip">Tip</p>
+        <div class="tipInputContainer">
+          <span>%</span>
+          <input
+            type="text"
+            placeholder="10"
+            class="tip-input js-tip-input"
+            onkeyup="calculateBill()"
+          />
+        </div>
+      </div>
+
+      <div class="people-bill-container">
+        <div class="people-container">
+          <div class="people">Peole</div>
+          <div class="plus-minus-container">
+            <button class="plus-button js-plus-button" onclick="addPeople()">
+              +
+            </button>
+            <span class="persons js-persons">1</span
+            ><button
+              class="minus-button js-minus-button"
+              onclick="removePeople()"
+            >
+              -
+            </button>
+          </div>
+        </div>
+
+        <div class="bill-container">
+          <div class="total-per-person">Total per person</div>
+          <div class="bill js-bill">$0.00</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="tip-calculator.js"></script>
+  </body>
+</html>

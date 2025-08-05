@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Shopping List</title>
+    <link rel="stylesheet" href="shopping-list.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="container">
+        <div class="title-container">
+          <img src="image/note.png" alt="" class="image" />
+          <span class="title">Shopping List</span>
+        </div>
+
+        <input
+          type="text"
+          placeholder="Enter Item"
+          class="js-enter-item-input enter-item-input"
+        />
+        <button class="js-add-item-button add-item-button">
+          <i class="fa-solid fa-plus"></i> Add Item
+        </button>
+        <input
+          type="text"
+          placeholder="Filter Items"
+          class="filter-item-input"
+        />
+      </div>
+
+      <div>
+        <ul class="js-list list"></ul>
+
+        <button class="js-clear-button clear-button">Clear All</button>
+      </div>
+    </div>
+    <script src="shopping-list.js"></script>
+  </body>
+</html>
